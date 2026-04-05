@@ -1,0 +1,6 @@
+s="sneha"
+y=""
+if s == y:
+    print("its a palindrome")
+else:
+    print("no")
